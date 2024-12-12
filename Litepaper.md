@@ -10,7 +10,9 @@ GladesAI gives developers and AI creators the freedom to build sophisticated too
 
 # Team
 **Robert** brings nearly two decades of programming expertise to GladesAI, beginning with MIPS subroutines before mastering C and C++. His passion for mathematics and finance led him to develop sophisticated stock analysis systems, which evolved into the foundation of the Glades engine. After serving as a software engineer at FactSet where he worked on their screening engine, Robert transitioned to DeFi full-time and now dedicates his efforts entirely to advancing the GladesAI project.  
-**Daniel** combines ten years of investment experience in stocks and commodities with strong quantitative research skills and Python programming knowledge. His recent focus on artificial intelligence and neural networks allows him to bridge the gap between traditional investment strategies and emerging AI technologies. Daniel's ongoing exploration of AI applications in financial markets brings valuable insights to the project's development.  
+
+**Daniel** combines ten years of investment experience in stocks and commodities with strong quantitative research skills and Python programming knowledge. His recent focus on artificial intelligence and neural networks allows him to bridge the gap between traditional investment strategies and emerging AI technologies. Daniel's ongoing exploration of AI applications in financial markets brings valuable insights to the project's development. 
+ 
 **Matthew**'s eight years of software development experience spans machine-oriented programming and virtual reality game development. His proficiency in C++, Go, Python, and web development has been instrumental in building the Glades Engine infrastructure. Matthew applies his expertise in game theory and practical applications to create innovative tools for stock and crypto ecosystems, helping shape the future of financial technology.
 
 # Technology
