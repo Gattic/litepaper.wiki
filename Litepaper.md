@@ -1,12 +1,12 @@
 # Introduction
 
-     Glades AI transforms how artificial intelligence is created and understood. Our platform empowers developers to create and implement sophisticated AI models while retaining ownership of their intellectual property. By providing enterprise-grade AI development tools and infrastructure, we enable organizations of all sizes to harness the power of artificial intelligence for their unique needs.  
+Glades AI transforms how artificial intelligence is created and understood. Our platform empowers developers to create and implement sophisticated AI models while retaining ownership of their intellectual property. By providing enterprise-grade AI development tools and infrastructure, we enable organizations of all sizes to harness the power of artificial intelligence for their unique needs.  
 We've created an ecosystem where developing AI has become easy and rewarding. Whether you're collaborating with colleagues on machine learning algorithms or using our gamified system to train models, GladesAI provides the infrastructure to make AI development profitable. Our platform integrates seamlessly across multiple channels - from standard programming languages like C++ and Python to popular platforms like Discord and Telegram, enabling widespread deployment and usability.  
 The future of AI should be open to all. Through the GladesAI marketplace, anyone can share, license, or even sell their models. We're building more than a platform - we're creating a community where technological innovation is rewarded and creators maintain control of their intellectual property.
 
 # About
 
-     GladesAI is a technological research company focused on artificial intelligence development and gaming. While most current AI solutions rely on secret models with secret inputs or repackaged implementations, you can develop your own models designed for your specific needs. Our solutions can be applied to everything from manufacturing optimization to scientific research to video games.  
+GladesAI is a technological research company focused on artificial intelligence development and gaming. While most current AI solutions rely on secret models with secret inputs or repackaged implementations, you can develop your own models designed for your specific needs. Our solutions can be applied to everything from manufacturing optimization to scientific research to video games.  
 We believe in open-source development and provide free products and services that users can implement. Our platform enables anyone to create custom AI models from scratch, with full control over the training process. Users can run these models locally on their own hardware, ensuring their data and intellectual property remain private and secure.  
 GladesAI gives developers and AI creators the freedom to build sophisticated tools without compromise. From processing complex datasets to developing automated systems, our platform provides the foundation for independent AI development while keeping creators in control of their innovations.
 
@@ -18,9 +18,10 @@ GladesAI gives developers and AI creators the freedom to build sophisticated too
 **Matthew Carlson**'s eight years of software development experience spans machine-oriented programming and virtual reality game development. His proficiency in C++, Go, Python, and web development has been instrumental in building the Glades Engine infrastructure. Matthew applies his expertise in game theory and practical applications to create innovative tools for stock and crypto ecosystems, helping shape the future of financial technology.
 
 # Technology
-     At the core of GladesAI lies our implementation of Deep Learning through Feed Forward Neural Networks. These neural networks form the foundation of many modern AI systems including large language models. We provide the ability to create, customize, and run your own neural networks locally on your computer. In addition, we supply various regularization and generalization techniques whilst also supplying unique visualizations of the Neural Networks.  
 
-     Our technology stack is built on three primary open-source C++ libraries: ShmeaDB, GladesAI, and GFXplusplus. These libraries are designed with minimal dependencies to ensure maximum portability and efficiency. This architecture allows our system to run seamlessly on both 32-bit and 64-bit environments, giving users the flexibility to deploy models locally on their own hardware.  
+ At the core of GladesAI lies our implementation of Deep Learning through Feed Forward Neural Networks. These neural networks form the foundation of many modern AI systems including large language models. We provide the ability to create, customize, and run your own neural networks locally on your computer. In addition, we supply various regularization and generalization techniques whilst also supplying unique visualizations of the Neural Networks.  
+
+Our technology stack is built on three primary open-source C++ libraries: ShmeaDB, GladesAI, and GFXplusplus. These libraries are designed with minimal dependencies to ensure maximum portability and efficiency. This architecture allows our system to run seamlessly on both 32-bit and 64-bit environments, giving users the flexibility to deploy models locally on their own hardware.  
 The GladesAI engine processes complex data through sophisticated neural network analysis. Users can access our technology through multiple channels to suit their needs:
 - Direct integration with our open-source C++ libraries
 - Web API access for remote deployments
