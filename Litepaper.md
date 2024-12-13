@@ -101,20 +101,20 @@ Our focus remains on building sustainable value through:
 - Integration throughout growing ecosystems
 
 # Tokenomics
-The $GLDS token powers the Glades AI Economy, creating an ecosystem and community where developers can build models, participate in training, and earn rewards for their efforts. This incentivizes both innovation and active participation in our platform's growth.
+The $GS token powers the Glades AI Economy, creating an ecosystem and community where developers can build models, participate in training, and earn rewards for their efforts. This incentivizes both innovation and active participation in our platform's growth.
 
 ## Token Fundamentals
-- Total Supply: 100,000,000 GLDS
+- Total Supply: 100,000,000 GS
 
 ## Token Distribution
 Our token allocation is structured to ensure fair distribution while maintaining resources for growth:
-- Public Distribution: 80,000,000 GLDS (80%)
-- Team Allocation: 10,000,000 GLDS (10%)
-- Partnership Reserve: 5,000,000 GLDS (5%)
-- Exchange Listings: 5,000,000 GLDS (5%)
+- Public Distribution: 80,000,000 GS (80%)
+- Team Allocation: 10,000,000 GS (10%)
+- Partnership Reserve: 5,000,000 GS (5%)
+- Exchange Listings: 5,000,000 GS (5%)
 
 ## Token Utility
-The GLDS token serves as the foundation of our AI economy, enabling:
+The GS token serves as the foundation of our AI economy, enabling:
 - Token holders benefit from revenue-driven buybacks, creating sustained buy pressure.
 - Future staking rewards with enhanced platform capabilities.
 
