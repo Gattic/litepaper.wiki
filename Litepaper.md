@@ -15,6 +15,7 @@ We believe in open-source development and provide free products and services tha
 GladesAI gives developers and AI creators the freedom to build sophisticated tools without compromise. From processing complex datasets to developing automated systems, our platform provides the foundation for independent AI development while keeping creators in control of their innovations.
 
 # Team
+
 **Robert Caneiro** brings nearly two decades of programming expertise to GladesAI, beginning with MIPS subroutines before mastering C and C++. His passion for mathematics and finance led him to develop sophisticated stock analysis systems, which evolved into the foundation of the Glades engine. After serving as a software engineer at FactSet where he worked on their screening engine, Robert transitioned to DeFi full-time and now dedicates his efforts entirely to advancing the GladesAI project.  
 
 **Daniel Brewster** combines ten years of investment experience in stocks and commodities with strong quantitative research skills and Python programming knowledge. His recent focus on artificial intelligence and neural networks allows him to bridge the gap between traditional investment strategies and emerging AI technologies. Daniel's ongoing exploration of AI applications in financial markets brings valuable insights to the project's development. 
@@ -103,20 +104,20 @@ Our focus remains on building sustainable value through:
 - Integration throughout growing ecosystems
 
 # Tokenomics
-The $GS token powers the Glades AI Economy, creating an ecosystem and community where developers can build models, participate in training, and earn rewards for their efforts. This incentivizes both innovation and active participation in our platform's growth.
+The $GLDS token powers the Glades AI Economy, creating an ecosystem and community where developers can build models, participate in training, and earn rewards for their efforts. This incentivizes both innovation and active participation in our platform's growth.
 
 ## Token Fundamentals
 - Total Supply: 100,000,000 GS
 
 ## Token Distribution
 Our token allocation is structured to ensure fair distribution while maintaining resources for growth:
-- Public Distribution: 80,000,000 GS (80%)
-- Team Allocation: 10,000,000 GS (10%)
-- Partnership Reserve: 5,000,000 GS (5%)
-- Exchange Listings: 5,000,000 GS (5%)
+- Public Distribution: 80,000,000 GLDS (80%)
+- Team Allocation: 10,000,000 GLDS (10%)
+- Partnership Reserve: 5,000,000 GLDS (5%)
+- Exchange Listings: 5,000,000 GLDS (5%)
 
 ## Token Utility
-The GS token serves as the foundation of our AI economy, enabling:
+The GLDS token serves as the foundation of our AI economy, enabling:
 - Token holders benefit from revenue-driven buybacks, creating sustained buy pressure.
 - Future staking rewards with enhanced platform capabilities.
 
