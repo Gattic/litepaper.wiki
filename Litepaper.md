@@ -2,7 +2,7 @@ Welcome to the litepaper
 
 # Introduction
 
-GladesAI transforms how artificial intelligence is created and understood. Our platform empowers developers to create and implement sophisticated AI models while retaining ownership of their intellectual property. By providing enterprise-grade AI development tools and infrastructure, we enable organizations of all sizes to harness the power of artificial intelligence for their unique needs.  
+Glades transforms how artificial intelligence is created and understood. Our platform empowers developers to create and implement sophisticated AI models while retaining ownership of their intellectual property. By providing enterprise-grade AI development tools and infrastructure, we enable organizations of all sizes to harness the power of artificial intelligence for their unique needs.  
 
 We've created an ecosystem where developing AI has become easy and rewarding. Whether you're collaborating with colleagues on machine learning algorithms or using our gamified system to train models, Glades provides the infrastructure to make AI development profitable. Our platform integrates seamlessly across multiple channels - from standard programming languages like C++ and Python to popular platforms like Discord and Telegram, enabling widespread deployment and usability.  
 
