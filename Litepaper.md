@@ -1,5 +1,3 @@
-Welcome to the litepaper 
-
 # Introduction
 
 Glades transforms how artificial intelligence is created and understood. Our platform empowers developers to create and implement sophisticated AI models while retaining ownership of their intellectual property. By providing enterprise-grade AI development tools and infrastructure, we enable organizations of all sizes to harness the power of artificial intelligence for their unique needs.  
