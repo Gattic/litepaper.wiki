@@ -81,7 +81,7 @@ Our development roadmap focuses on expanding capabilities across multiple domain
 The Glades platform serves as a foundation for the AI economy, enabling:
 - Access to advanced AI capabilities
 - Participation in marketplace model royalties
-- Play to Train your models
+- Play2Train™ your models
 - Collaborative development opportunities
 - Community-driven innovation
 
