@@ -130,5 +130,3 @@ Our focus remains on building sustainable value through:
 - Regular token buybacks from business revenue
 - Strategic burns to manage token supply
 - Integration of the token throughout our growing ecosystem
-
-Thanks for reading, we wish you well....
